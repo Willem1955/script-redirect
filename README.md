@@ -1,2 +1,3 @@
 to run :
-https://raw.githubusercontent.com/Willem1955/script-redirect/main/QR-Download.html
+https://willem1955.github.io/script-redirect/QR-Download.html
+
